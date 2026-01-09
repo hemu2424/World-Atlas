@@ -1,0 +1,167 @@
+[
+  {
+    "id": 1,
+    "countryName": "India",
+    "capital": "New Delhi",
+    "population": "1.4 Billion",
+    "nationalLanguage": "Hindi",
+    "religion": "Hinduism",
+    "nationalAnthem": "Jana Gana Mana",
+    "image": "https://flagcdn.com/w320/in.png",
+    "facts": "India is the world's largest democracy."
+  },
+  {
+    "id": 2,
+    "countryName": "United States",
+    "capital": "Washington, D.C.",
+    "population": "331 Million",
+    "nationalLanguage": "English",
+    "religion": "Christianity",
+    "nationalAnthem": "The Star-Spangled Banner",
+    "image": "https://flagcdn.com/w320/us.png",
+    "facts": "The USA has the largest economy in the world."
+  },
+  {
+    "id": 3,
+    "countryName": "United Kingdom",
+    "capital": "London",
+    "population": "67 Million",
+    "nationalLanguage": "English",
+    "religion": "Christianity",
+    "nationalAnthem": "God Save the King",
+    "image": "https://flagcdn.com/w320/gb.png",
+    "facts": "London is one of the world's oldest cities."
+  },
+  {
+    "id": 4,
+    "countryName": "Canada",
+    "capital": "Ottawa",
+    "population": "38 Million",
+    "nationalLanguage": "English, French",
+    "religion": "Christianity",
+    "nationalAnthem": "O Canada",
+    "image": "https://flagcdn.com/w320/ca.png",
+    "facts": "Canada has the longest coastline in the world."
+  },
+  {
+    "id": 5,
+    "countryName": "Australia",
+    "capital": "Canberra",
+    "population": "26 Million",
+    "nationalLanguage": "English",
+    "religion": "Christianity",
+    "nationalAnthem": "Advance Australia Fair",
+    "image": "https://flagcdn.com/w320/au.png",
+    "facts": "Australia is both a country and a continent."
+  },
+  {
+    "id": 6,
+    "countryName": "Germany",
+    "capital": "Berlin",
+    "population": "83 Million",
+    "nationalLanguage": "German",
+    "religion": "Christianity",
+    "nationalAnthem": "Deutschlandlied",
+    "image": "https://flagcdn.com/w320/de.png",
+    "facts": "Germany is famous for its engineering and cars."
+  },
+  {
+    "id": 7,
+    "countryName": "France",
+    "capital": "Paris",
+    "population": "65 Million",
+    "nationalLanguage": "French",
+    "religion": "Christianity",
+    "nationalAnthem": "La Marseillaise",
+    "image": "https://flagcdn.com/w320/fr.png",
+    "facts": "France is the most visited country in the world."
+  },
+  {
+    "id": 8,
+    "countryName": "Japan",
+    "capital": "Tokyo",
+    "population": "125 Million",
+    "nationalLanguage": "Japanese",
+    "religion": "Shintoism, Buddhism",
+    "nationalAnthem": "Kimigayo",
+    "image": "https://flagcdn.com/w320/jp.png",
+    "facts": "Japan is known for advanced technology."
+  },
+  {
+    "id": 9,
+    "countryName": "China",
+    "capital": "Beijing",
+    "population": "1.41 Billion",
+    "nationalLanguage": "Mandarin",
+    "religion": "Buddhism",
+    "nationalAnthem": "March of the Volunteers",
+    "image": "https://flagcdn.com/w320/cn.png",
+    "facts": "China has the largest population in the world."
+  },
+  {
+    "id": 10,
+    "countryName": "Brazil",
+    "capital": "Brasília",
+    "population": "213 Million",
+    "nationalLanguage": "Portuguese",
+    "religion": "Christianity",
+    "nationalAnthem": "Hino Nacional Brasileiro",
+    "image": "https://flagcdn.com/w320/br.png",
+    "facts": "Brazil is famous for football and the Amazon rainforest."
+  },
+  {
+    "id": 11,
+    "countryName": "Russia",
+    "capital": "Moscow",
+    "population": "146 Million",
+    "nationalLanguage": "Russian",
+    "religion": "Christianity",
+    "nationalAnthem": "State Anthem of Russia",
+    "image": "https://flagcdn.com/w320/ru.png",
+    "facts": "Russia is the largest country by land area."
+  },
+  {
+    "id": 12,
+    "countryName": "South Africa",
+    "capital": "Pretoria",
+    "population": "60 Million",
+    "nationalLanguage": "Multiple",
+    "religion": "Christianity",
+    "nationalAnthem": "National Anthem of South Africa",
+    "image": "https://flagcdn.com/w320/za.png",
+    "facts": "South Africa has 11 official languages."
+  },
+  {
+    "id": 13,
+    "countryName": "Italy",
+    "capital": "Rome",
+    "population": "59 Million",
+    "nationalLanguage": "Italian",
+    "religion": "Christianity",
+    "nationalAnthem": "Il Canto degli Italiani",
+    "image": "https://flagcdn.com/w320/it.png",
+    "facts": "Rome is known as the Eternal City."
+  },
+  {
+    "id": 14,
+    "countryName": "Mexico",
+    "capital": "Mexico City",
+    "population": "126 Million",
+    "nationalLanguage": "Spanish",
+    "religion": "Christianity",
+    "nationalAnthem": "Himno Nacional Mexicano",
+    "image": "https://flagcdn.com/w320/mx.png",
+    "facts": "Mexico introduced chocolate to the world."
+  },
+  {
+    "id": 15,
+    "countryName": "South Korea",
+    "capital": "Seoul",
+    "population": "51 Million",
+    "nationalLanguage": "Korean",
+    "religion": "Christianity, Buddhism",
+    "nationalAnthem": "Aegukga",
+    "image": "https://flagcdn.com/w320/kr.png",
+    "facts": "South Korea is a global tech hub."
+  }
+]

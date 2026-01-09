@@ -1,0 +1,21 @@
+[
+    {"id":1,
+        "icon":"MdPlace",
+        "title":"Find",
+        "detail":"ahmedabad, Gujarat"
+        
+        },
+        {"id":2,
+        "icon":"IoCallSharp",
+        "title":"Call us",
+        "detail":"9426719070"
+        
+        },{"id":3,
+        "icon":"TbMailPlus",
+        "title":"Mail us",
+        "detail":"hporiya06@gmail.com"
+        
+        }
+
+
+]
